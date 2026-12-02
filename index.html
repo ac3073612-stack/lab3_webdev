@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya.dev | Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo">Aditya.dev</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="achievements.html">Achievements</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section (Animated Text + Profile Image on Right) -->
+  <section class="hero-banner fade-in">
+    <div class="container hero-flex">
+      <div class="hero-text">
+        <p class="eyebrow-tag">WELCOME TO MY WORLD</p>
+        <h1>Hi, I'm <span class="animated-name">Aditya</span></h1>
+        <p class="hero-role">A Student &amp; Future Web Developer</p>
+        <p class="hero-sub">
+          I am learning web development and building creative projects using HTML and CSS.
+        </p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-green">View My Projects</a>
+          <a href="about.html" class="btn btn-dark-outline">About Me</a>
+        </div>
+      </div>
+
+      <!-- Profile Avatar on Right Side -->
+      <div class="hero-image-col">
+        <div class="profile-avatar-box" title="Aditya - Web Developer">
+        <img src="profile.png" alt="aditya profile">
+         
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-body">
+    <div class="container">
+      <div class="section-header-center">
+        <h2>Welcome to My Portfolio</h2>
+        <p>Explore my story, work and achievements.</p>
+      </div>
+
+      <!-- 3-Column Overview Grid -->
+      <div class="grid-3">
+        <article class="card">
+          <h3>My Story</h3>
+          <p>Learn more about my background, education, and passion for web development.</p>
+          <a href="about.html" class="btn btn-green">Read About Me</a>
+        </article>
+
+        <article class="card">
+          <h3>My Projects</h3>
+          <p>Check out the responsive websites and mini-applications I have created so far.</p>
+          <a href="projects.html" class="btn btn-green">Explore Projects</a>
+        </article>
+
+        <article class="card">
+          <h3>My Achievements</h3>
+          <p>Track my learning milestones from basic HTML tags to modern CSS Flexbox and Grid.</p>
+          <a href="achievements.html" class="btn btn-green">View Milestones</a>
+        </article>
+      </div>
+
+      <!-- Contact Section (Required in Lab 3 Structure) -->
+      <section id="contact" class="contact-section">
+        <div class="section-header-center">
+          <h2>Contact Me</h2>
+          <p>Have a project idea or want to connect? Send me a message!</p>
+        </div>
+
+        <div class="contact-card">
+          <form action="#" method="post">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" rows="4" placeholder="Write your message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-green" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <h3>Aditya.dev</h3>
+      <p>Learning, creating and improving every day.</p>
+      <p>Made with &hearts; by Aditya</p>
+      <a href="#top" class="back-to-top">Back to Home &uarr;</a>
+    </div>
+  </footer>
+
+</body>
+</html>
